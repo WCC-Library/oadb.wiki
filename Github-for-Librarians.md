@@ -4,7 +4,8 @@ GitHub = git repo hosting: collaboration, project management, simple web publish
 
 # Resources to Get Started
 * [How To Contribute to an OS project.](https://egghead.io/courses/how-to-contribute-to-an-open-source-project-on-github)
-*[Library Carpentry: Introduction](https://librarycarpentry.org/lc-git/)
+* [Library Carpentry: Introduction](https://librarycarpentry.org/lc-git/)
+* [Go-go gh-pages!](https://evanwill.github.io/go-go-ghpages/) by librarian Evan Will.
 
 ## Example projects
 * [Mozilla's Web Literacy Project](https://github.com/mozilla/web-lit-core)
